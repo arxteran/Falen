@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>From Falen</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bgcustom: '#F5D2D2',
+            navcustom: '#E45A92'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-bgcustom text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-navcustom text-white shadow p-4">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Dear Gyaaa</h1>
+    </div>
+  </header>
+
+  <!-- Hero Selamat Datang -->
+  <section class="max-w-6xl mx-auto p-6 grid md:grid-cols-2 gap-6 items-center">
+    <div>
+      <h2 class="text-3xl font-bold mb-2">Hii Gyaaa</h2>
+      <p class="text-gray-700 mb-4">
+        Sebelumnya sorry ya ambil foto kamu di ig tanpa seizin kamu, aku juga baru kesampaian bikinnin kamu website.
+        Jangan lupa klik setiap foto nya tar ada teks dari setiap fotonya hehe. Btw, foto yg pertama sengaja emang gabisa di klik. 
+      </p>
+    </div>
+    <div>
+      <img id="heroImage" src="assets/gya.jpg" alt="foto awal"
+           class="rounded-lg shadow-lg w-full object-cover">
+    </div>
+  </section>
+
+  <!-- Galeri Foto -->
+  <section class="max-w-6xl mx-auto p-6 grid sm:grid-cols-2 md:grid-cols-3 gap-6" id="galeri">
+    <!-- Foto akan ditampilkan lewat index.js -->
+  </section>
+
+  <!-- Lightbox (pop-up) -->
+  <div id="lightbox" class="fixed inset-0 bg-black/80 hidden items-center justify-center z-50 p-4">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-3xl w-full p-6 relative">
+      <img id="lbImage" src="" alt="Detail foto" class="rounded-lg w-full max-h-[80vh] object-contain">
+      <p id="lbText" class="text-gray-700 text-center font-medium mt-2"></p>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
